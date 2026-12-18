@@ -1,0 +1,325 @@
+{
+  "_comentario": "Divina Proteção — blindagem de estofados (Joinville-SC). Fontes: Instagram @divinaprotecaoblindagem e apresentação divinaprotecao.my.canva.site (coletados em 2026-12-18). Gerar com: py -3.12 gerador/scripts/build.py briefing.json site",
+  "identidade": {
+    "modo": "dark",
+    "hero": "arco",
+    "cartoes": "contorno",
+    "destaque": "cor",
+    "eyebrow": "linha",
+    "raio": 4,
+    "botoes": "reto",
+    "peso_titulo": 500,
+    "titulos_maiusculos": false,
+    "marca_dagua": true,
+    "cores": {
+      "primaria": "#c9a24f",
+      "secundaria": "#d9b36c",
+      "fundo": "#0b0a09"
+    },
+    "fontes": {
+      "titulo": "Playfair Display",
+      "texto": "Montserrat",
+      "destaque": "Playfair Display",
+      "script": "Great Vibes"
+    },
+    "logo": {
+      "principal": "img/escudo.png",
+      "claro": "img/escudo.png",
+      "icone": "img/escudo.png",
+      "tom": "colorido",
+      "mostrar_nome": true,
+      "altura": 42
+    },
+    "fontes_arquivos": [],
+    "tokens": {}
+  },
+  "sem_checagem_cfm": true,
+  "preloader": true,
+  "tratamento": "",
+  "nome": "Divina Proteção",
+  "titulo_profissional": "Blindagem de estofados",
+  "registro": "",
+  "cidade": "Joinville e região",
+  "dominio": "",
+  "instagram": "divinaprotecaoblindagem",
+  "whatsapp": "5547997526653",
+  "whatsapp_msg": "Olá, Divina Proteção! Vim pelo site e gostaria de um orçamento.",
+  "email": "",
+  "schema": {
+    "@type": "HomeAndConstructionBusiness",
+    "areaServed": "Joinville e região, SC",
+    "openingHours": "Mo-Sa 08:00-19:00",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Joinville",
+      "addressRegion": "SC",
+      "addressCountry": "BR"
+    }
+  },
+  "seo": {
+    "title": "Divina Proteção | Blindagem de Estofados em Joinville-SC",
+    "description": "Blindagem premium, higienização e revitalização de couro e camurça em Joinville e região. Peça seu orçamento personalizado pelo WhatsApp."
+  },
+  "rotulos": {
+    "sobre": "Quem somos",
+    "tratamentos": "Serviços",
+    "tratamentos_icone": "shield",
+    "local": "Onde atendemos",
+    "local_titulo": "Atendimento em Joinville e",
+    "local_destaque": "região",
+    "local_lead": "Cada móvel recebe uma avaliação individual. Conte o que você quer proteger e a nossa equipe combina tudo com você.",
+    "cta_curto": "Orçamento",
+    "cta_tratamentos": "Pedir orçamento",
+    "cta_local": "Pedir orçamento",
+    "faq_lead": "Não encontrou sua pergunta? Fale com a nossa equipe.",
+    "form_msg": "gostaria de um orçamento.",
+    "form_interesse": "Serviço",
+    "form_botao": "Pedir orçamento pelo WhatsApp",
+    "bolha": "Quer proteger seu estofado ou tirar uma dúvida? Fale com a nossa equipe pelo WhatsApp."
+  },
+  "hero": {
+    "titulo": "Proteção para aquilo que tem",
+    "destaque": "valor.",
+    "subtitulo": "Blindagem premium de estofados em Joinville e região. Uma camada invisível que ajuda seu sofá a enfrentar os imprevistos do dia a dia, para você viver sua casa com tranquilidade.",
+    "cta_primario": "Pedir meu orçamento",
+    "cta_secundario": "Conheça a Divina Proteção",
+    "imagem": "img/hero.webp",
+    "imagem_mobile": "img/hero-m.webp",
+    "imagem_alt": "Bruna e Thayron, fundadores da Divina Proteção",
+    "badges": [
+      {
+        "titulo": "Seg a sáb",
+        "texto": "das 08h às 19h"
+      },
+      {
+        "titulo": "Blindagem Premium",
+        "texto": "repele · protege · conserva"
+      },
+      {
+        "titulo": "Orçamento",
+        "texto": "personalizado pelo WhatsApp",
+        "ponto": true
+      }
+    ]
+  },
+  "beneficios": {
+    "eyebrow": "Blindagem Premium",
+    "titulo": "Mais proteção. Mais",
+    "destaque": "tranquilidade.",
+    "subtitulo": "Seu sofá vive a rotina da sua casa. E um pequeno acidente pode virar uma grande preocupação. A blindagem cria uma camada de proteção sobre as fibras do tecido.",
+    "itens": [
+      {
+        "icone": "drop",
+        "titulo": "Repelência",
+        "texto": "Ajuda a evitar a rápida absorção de líquidos pelo tecido."
+      },
+      {
+        "icone": "sparkle",
+        "titulo": "Conservação",
+        "texto": "Contribui para preservar a beleza e a cor do estofado."
+      },
+      {
+        "icone": "shield",
+        "titulo": "Proteção",
+        "texto": "Uma camada extra contra os imprevistos do dia a dia."
+      },
+      {
+        "icone": "home",
+        "titulo": "Tranquilidade",
+        "texto": "Mais liberdade para aproveitar sua casa com quem você ama."
+      },
+      {
+        "icone": "user",
+        "titulo": "Atendimento personalizado",
+        "texto": "Cada móvel recebe uma avaliação individual antes do serviço."
+      },
+      {
+        "icone": "award",
+        "titulo": "Profissionalismo",
+        "texto": "Atenção e responsabilidade do preparo ao acabamento."
+      }
+    ]
+  },
+  "sobre": {
+    "eyebrow": "Nossa história",
+    "titulo": "Cuidar da sua casa é cuidar das suas",
+    "destaque": "memórias.",
+    "paragrafos": [
+      "A Divina Proteção nasceu para proteger aquilo que faz parte da sua história. Somos especializados em blindagem e conservação de estofados, unindo cuidado, tecnologia e atendimento personalizado.",
+      "À frente da empresa estão Bruna e Thayron, que cuidam de cada móvel como se fosse único. Porque não protegemos apenas estofados: protegemos o sofá onde a família se reúne, a poltrona onde você descansa e o ambiente onde você recebe quem ama."
+    ],
+    "imagem": "img/sobre.webp",
+    "imagem_alt": "Bruna e Thayron, da Divina Proteção",
+    "assinatura": "Bruna & Thayron",
+    "cta": "Quero proteger meu estofado",
+    "formacao_titulo": "Como cuidamos do seu estofado",
+    "formacao": [
+      {
+        "ano": "01",
+        "titulo": "Avaliamos",
+        "texto": "Conhecemos o tecido e o móvel."
+      },
+      {
+        "ano": "02",
+        "titulo": "Preparamos",
+        "texto": "Preparamos o ambiente e o estofado."
+      },
+      {
+        "ano": "03",
+        "titulo": "Aplicamos",
+        "texto": "Realizamos a aplicação da Blindagem Premium."
+      },
+      {
+        "ano": "04",
+        "titulo": "Finalizamos",
+        "texto": "Conferimos o resultado e orientamos você."
+      }
+    ]
+  },
+  "tratamentos": {
+    "eyebrow": "Serviços",
+    "titulo": "Cuidado",
+    "destaque": "completo",
+    "modo": "procedimento",
+    "itens": [
+      {
+        "categoria": "Proteção",
+        "titulo": "Blindagem Premium",
+        "texto": "Proteção invisível que ajuda a repelir líquidos e reduzir a absorção, preservando o tecido por mais tempo.",
+        "tags": [
+          "Repele",
+          "Protege",
+          "Conserva"
+        ],
+        "imagem": "img/blindagem.webp",
+        "icone": "shield"
+      },
+      {
+        "categoria": "Limpeza profissional",
+        "titulo": "Higienização",
+        "texto": "Antes de proteger, podemos recuperar. Limpeza profissional para devolver aparência e conforto.",
+        "tags": [
+          "Estofados",
+          "Colchões",
+          "Tapetes"
+        ],
+        "imagem": "img/higienizacao.webp",
+        "icone": "sparkle"
+      },
+      {
+        "categoria": "Revitalização + hidratação",
+        "titulo": "Couro",
+        "texto": "Cuidado específico para revitalizar e conservar estofados de couro.",
+        "tags": [
+          "Revitaliza",
+          "Hidrata",
+          "Conserva"
+        ],
+        "imagem": "img/couro.webp",
+        "icone": "sofa"
+      },
+      {
+        "categoria": "Revitalização",
+        "titulo": "Camurça",
+        "texto": "Tratamento específico para cuidar e revitalizar a camurça.",
+        "tags": [
+          "Cuidado",
+          "Toque",
+          "Aparência"
+        ],
+        "imagem": "img/camurca.webp",
+        "icone": "sofa"
+      }
+    ]
+  },
+  "para_quem": {
+    "eyebrow": "O que protegemos",
+    "titulo": "Proteção para diferentes",
+    "destaque": "peças",
+    "itens": [
+      "Sofás e poltronas",
+      "Cadeiras",
+      "Colchões",
+      "Tapetes",
+      "Cortinas",
+      "Tecidos náuticos"
+    ],
+    "imagem": "img/sofa-claro.webp",
+    "imagem_alt": "Sofá claro com almofadas em sala aconchegante"
+  },
+  "faq": {
+    "eyebrow": "Dúvidas",
+    "titulo": "Ficou alguma",
+    "destaque": "dúvida?",
+    "itens": [
+      {
+        "p": "O que é a blindagem de estofados?",
+        "r": "É a aplicação de uma camada de proteção sobre as fibras do tecido. Ela ajuda a repelir líquidos e a reduzir a absorção rápida, o que dá tempo para limpar antes que vire mancha."
+      },
+      {
+        "p": "Quais peças vocês protegem?",
+        "r": "Sofás, poltronas, cadeiras, colchões, tapetes, cortinas e tecidos náuticos."
+      },
+      {
+        "p": "Meu sofá precisa estar limpo antes da blindagem?",
+        "r": "Se o estofado precisar, fazemos a higienização antes. Na avaliação a gente olha o tecido e indica o melhor caminho."
+      },
+      {
+        "p": "Quanto custa?",
+        "r": "O valor depende da peça, do tamanho, do tecido e do serviço. Por isso o orçamento é personalizado: mande fotos do seu estofado pelo WhatsApp."
+      },
+      {
+        "p": "Vocês cuidam de couro e camurça?",
+        "r": "Sim. Couro recebe revitalização e hidratação, e camurça recebe revitalização. Cada material tem um cuidado específico."
+      },
+      {
+        "p": "Quais regiões e horários vocês atendem?",
+        "r": "Joinville e região, de segunda a sábado, das 08h às 19h."
+      }
+    ]
+  },
+  "locais": [
+    {
+      "nome": "Divina Proteção",
+      "bairro": "Joinville",
+      "endereco": "Atendimento em Joinville e região",
+      "cidade": "Santa Catarina",
+      "horarios": "Segunda a sábado, 08h às 19h",
+      "maps_url": "https://www.google.com/maps?q=Joinville,+SC",
+      "maps_embed": "https://www.google.com/maps?q=Joinville,+SC&z=11&output=embed",
+      "imagem": ""
+    }
+  ],
+  "agendamento": {
+    "eyebrow": "Orçamento",
+    "titulo": "Vamos proteger o",
+    "destaque": "seu?",
+    "subtitulo": "Conte qual móvel você quer proteger. A nossa equipe avalia a sua necessidade e apresenta a melhor solução para você.",
+    "interesses": [
+      "Blindagem Premium",
+      "Higienização",
+      "Couro",
+      "Camurça",
+      "Ainda não sei"
+    ],
+    "periodos": [
+      "Manhã",
+      "Tarde"
+    ],
+    "garantias": [
+      "Orçamento personalizado",
+      "Avaliação individual de cada peça",
+      "Atendimento de segunda a sábado"
+    ],
+    "imagem_fundo": "img/fundo-sofa.webp"
+  },
+  "rodape": {
+    "tagline": "Blindagem premium de estofados. Proteção para aquilo que tem valor.",
+    "aviso": ""
+  },
+  "favicon": {
+    "ico": "favicon.ico",
+    "png": "img/favicon-192.png",
+    "apple": "img/apple-touch-icon.png"
+  }
+}

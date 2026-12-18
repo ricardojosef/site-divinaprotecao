@@ -1,0 +1,25 @@
+{
+  "modo": "light",
+  "cores": {
+    "primaria": "#b9790d",
+    "secundaria": "#fad860",
+    "fundo": "#ffffff"
+  },
+  "hero": "arco",
+  "cartoes": "solido",
+  "destaque": "italico",
+  "eyebrow": "icone",
+  "raio": 20,
+  "botoes": "pilula",
+  "fontes": {
+    "titulo": "TODO",
+    "texto": "TODO",
+    "destaque": "TODO"
+  },
+  "logo": {
+    "principal": "img/logo.png",
+    "icone": "img/favicon.png",
+    "tom": "colorido",
+    "mostrar_nome": true
+  }
+}

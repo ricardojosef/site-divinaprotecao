@@ -1,0 +1,35 @@
+/* Gerado por build.py a partir de briefing.identidade — não edite à mão. */
+:root {
+  --bg: #0b0a09;
+  --bg-2: #13110f;
+  --bg-3: #1c1a17;
+  --text: #f2f0ee;
+  --muted: #9f9d9c;
+  --faint: #6c6b69;
+  --line: #272624;
+  --accent: #c9a24f;
+  --on-accent: #211c12;
+  --accent-2: #d9b36c;
+  --emphasis: #d9b36c;
+  --emphasis-on-dark: #d9b36c;
+  --hero-btn: #c9a24f;
+  --on-hero-btn: #211c12;
+  --icon-fg: #d9b36c;
+  --icon-bg: #352b18;
+  --hero-dark: #2b210d;
+  --hero-dark-rgb: 43, 33, 13;
+  --surface: transparent;
+  --surface-border: #393837;
+  --blur: 0px;
+  --shadow: none;
+  --radius: 4px;
+  --radius-sm: 4px;
+  --btn-radius: 2px;
+  --font-title: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-text: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-emphasis: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-script: "Great Vibes", cursive;
+  --title-weight: 500;
+  --title-case: none;
+  --title-tracking: -.02em;
+}
